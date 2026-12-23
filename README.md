@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Status-Completed-00FF66?style=flat-square&labelColor=16221B" alt="Status" />
 </p>
 
-An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.0: Future Career for CS/IT Graduates**, delivered by **Ts. Nor Faiz bin Muhammad Noor** (CEO of Bintara Solutions Sdn Bhd & former Microsoft Consultant) for SECP1513 Technology and Information System at Universiti Teknologi Malaysia (UTM)[cite: 1, 5, 8].
+An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.0: Future Career for CS/IT Graduates**, delivered by **Ts. Nor Faiz bin Muhammad Noor** (CEO of Bintara Solutions Sdn Bhd & former Microsoft Consultant) for SECP1513 Technology and Information System at Universiti Teknologi Malaysia (UTM).
 
 ---
 
