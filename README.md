@@ -1,75 +1,75 @@
-# ⚡ Industry Talk 4.0 Case Study: Future Career for CS/IT Graduates
+# ⚡ Industry Talk Case Study: From Developer to CEO
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Course-SECP1513_TIS-00FF66?style=flat-square&logo=github&logoColor=black&labelColor=16221B" alt="Course" />
-  <img src="https://img.shields.io/badge/UTM-Faculty_of_Computing-00FF66?style=flat-square&logo=university&logoColor=black&labelColor=16221B" alt="UTM" />
-  <img src="https://img.shields.io/badge/Date-09_December_2026-00FF66?style=flat-square&labelColor=16221B" alt="Date" />
-  <img src="https://img.shields.io/badge/Status-Completed-00FF66?style=flat-square&labelColor=16221B" alt="Status" />
+  <img src="https://img.shields.io/badge/Course-SECP1513_TIS-D4AF37?style=flat-square&logo=github&logoColor=141414&labelColor=141414" alt="Course" />
+  <img src="https://img.shields.io/badge/UTM-Faculty_of_Computing-D4AF37?style=flat-square&logo=university&logoColor=141414&labelColor=141414" alt="UTM" />
+  <img src="https://img.shields.io/badge/Date-26_October_2026-D4AF37?style=flat-square&labelColor=141414" alt="Date" />
+  <img src="https://img.shields.io/badge/Status-Completed-D4AF37?style=flat-square&labelColor=141414" alt="Status" />
 </p>
 
-An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.0: Future Career for CS/IT Graduates**, delivered by **Ts. Nor Faiz bin Muhammad Noor** (CEO of Bintara Solutions Sdn Bhd & former Microsoft Consultant) for SECP1513 Technology and Information System at Universiti Teknologi Malaysia (UTM).
+A comprehensive analysis and e-Portfolio reflection on the industry webinar **"From Developer to CEO: The Perfect Blend of Technology and Business"**, hosted by the Faculty of Computing, Universiti Teknologi Malaysia (UTM).
 
 ---
 
-## 📌 Event Overview
+### 📖 Event Overview
 
-| Detail | Information |
+| Field | Details |
 | :--- | :--- |
-| **Event** | TIS Webinar — Industry Talk 4.0 |
-| **Topic** | Future Career for CS/IT Graduates |
-| **Speaker** | Ts. Nor Faiz bin Muhammad Noor (CEO, Bintara Solutions Sdn Bhd) |
-| **Date** | 09 December 2026 |
-| **Course** | SECP1513 Technology and Information System (UTM) |
+| **Event** | Industry Webinar — Technology and Information System (TIS) |
+| **Topic** | From Developer to CEO: The Perfect Blend of Technology and Business |
+| **Speaker** | Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO of AR Mechatronics PLT / Associate Professor at UTM) |
+| **Date & Time** | Monday, 26 October 2026 \| 2:00 PM – 4:00 PM |
+| **Participant** | TEY HAO RUI (Matric No: A26CS0398) \| Year 1 Computer Network & Security Student |
 
 ---
 
-## 🖼️ Event Poster
+### 🎨 Team Reflection Poster & Evidence
+
+As part of our SECP1513 coursework, our team (Group of 5) collaborated on a reflective poster summarizing key takeaways, business models, user vs. buyer dynamics, and project execution frameworks:
 
 <p align="center">
-  <img src="./photo_2026-12-23_23-39-24.jpg" width="45%" alt="TIS Webinar Industrial Talk 4.0 Poster" />
+  <img src="./assets/poster.jpg" alt="TIS Webinar Reflection Poster" width="100%" />
 </p>
 
----
-
-## 📰 Two-Page Newsletter Showcase
-
-<p align="center">
-  <img src="./image1.png" width="48%" alt="Newsletter Page 1" />
-  <img src="./image2.png" width="48%" alt="Newsletter Page 2" />
-</p>
+- 📊 **Speaker Presentation Slide**: [`Dr_Hafis_From_Developer_to_CEO_TIS.pdf`](./Dr_Hafis_From_Developer_to_CEO_TIS.pdf)
 
 ---
 
-## 🧠 Key Highlights & Takeaways
+### 💡 Core Takeaways & Business Frameworks
 
-- **Tech Evolution & Continuous Learning**: Tools evolve rapidly—from PHP and Big Data/IoT to AI and Quantum Computing. With 39% of core skills projected to change by 2030, employers prioritize fast learners who can read documentation, test, and fix independently.
-- **Human–AI Collaboration**: AI handles speed (drafting routine code, simple bug fixes, rapid prototyping), while humans own judgment (testing edge cases, security reviews, user needs, and explaining trade-offs).
-- **Personal Branding Beyond CGPA**: Recruiters check your digital footprint before offering an interview. Beyond grades, employers look for **6 key qualities**: proof of skills (real projects), AI collaboration, judgment, communication, consistency, and initiative.
-- **4-Year Career Roadmap (Road to 2030)**:
+#### 1. Mindset Shift: Developer vs. CEO Responsibilities
+| Perspective | Core Question Focus | Primary Focus Areas |
+| :--- | :--- | :--- |
+| **Developer** | *"Does the system work?"* | Problem analysis, solution architecture, code testing, and bug fixing. |
+| **CEO / Founder** | *"Why will customers pay & subscribe?"* | Value proposition, operational sustainability, cash discipline, and revenue models. |
 
-| Year | Primary Focus & Milestones |
-| :---: | :--- |
-| **Year 1** | Set up GitHub & LinkedIn, build 1 small project. |
-| **Year 2** | Build 2 projects with clear documentation and explore AI tools. |
-| **Year 3** | Gain internship experience and contribute to open-source projects. |
-| **Year 4** | Polish a 1-page CV and launch an MVP. |
+#### 2. Customer Understanding: User vs. Buyer Dynamics
+Using the **MyREDS** (Resident Easy Decision System) case study presented by Dr. Hafis:
+- **End-Users (Residents/Visitors/Guards)**: Prioritize task speed, intuitive interface, and reliable access control.
+- **Buyers (Management/HOA Boards)**: Focus on compliance, auditability, data privacy, and subscription renewals.
 
-- **Employee vs. Founder Mindset**: Working as an employee first offers a steady paycheck, lower risk, and mentorship to see how the industry operates before venturing out as a founder.
+#### 3. Revenue Models in Tech Solutions
+- **Subscription Services**: Recurring monthly/annual fees.
+- **Implementation & Onboarding**: Setup, custom integration, and staff training.
+- **Hardware & Maintenance**: Physical gate/device deployment, upkeep, and feature customization.
 
----
-
-## 💡 Personal Reflection
-
-> *"Innovation helps people most when speed is paired with human care and understanding every line."*
-
-Previously, I viewed personal branding as superficial self-promotion and relied on quick AI-generated answers without deeply checking edge cases. This session shifted my mindset from being a passive student chasing grades to an active builder earning trust—learning one new tool each semester, reviewing AI outputs critically, and owning every line of code I ship.
+#### 4. AI Capabilities vs. Human Ownership
+- **AI Assistance**: Accelerates prototyping, code generation, error explanation, and test case suggestions.
+- **Human Ownership**: Essential for final system architecture, security validation, pilot testing, and post-sale operational reliability.
 
 ---
 
-## 👥 Team Members (Group 2: Mee Tarik)
+### 💡 Personal Reflection
 
-- **TEY HAO RUI** (Matric: A26CS0398)
-- **LIM GUAN CHENG** (Matric: A26CS0162)
-- **TEE JIA XUAN** (Matric: A26CS0392)
-- **MUHAMMAD ADLI ZULFA BIN MOHAMAD ZAHID** (Matric: A26CS0191)
-- **MUHAMMAD AQIL ALHAY BIN ZULKARNAIN** (Matric: A26CS0206)
+> *"Writing clean, bug-free code is only a baseline requirement in real-world software engineering—technology must align with user problems and business sustainability."*
+
+As a Year 1 Computer Network & Security student at UTM, this talk reshaped how I view software engineering. Moving forward, I aim to combine technical execution with business awareness—ensuring that network and software solutions I design are not only secure and functional, but also provide clear, scalable value to end-users and organizations.
+
+---
+
+👥 **Team Members (Group Collaboration - Group 5)**:
+- **TEY HAO RUI** (Matric: `A26CS0398`)
+- **LIM GUAN CHENG** (Matric: `A26CS0162`)
+- **TEE JIA XUAN** (Matric: `A26CS0392`)
+- **MUHAMMAD ADLI ZULFA BIN MOHAMAD ZAHID** (Matric: `A26CS0191`)
+- **MUHAMMAD AQIL ALHAY BIN ZULKARNAIN** (Matric: `A26CS0206`)
