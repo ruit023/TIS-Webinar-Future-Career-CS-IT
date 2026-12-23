@@ -11,6 +11,12 @@ An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.
 
 ---
 
+## 📌 Event Poster
+
+<p align="center">
+  <img src="./photo_2026-12-23_23-39-24.jpg" width="48%" alt="TIS Webinar Industrial Talk 4.0 Poster" />
+</p>
+
 <p align="center">
   <img src="./image1.png" width="48%" alt="Newsletter Page 1" />
   <img src="./image2.png" width="48%" alt="Newsletter Page 2" />
@@ -18,15 +24,15 @@ An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.
 
 ## 🧠 Key Highlights & Takeaways
 
-* **Tech Evolution & Continuous Learning**: Tools evolve rapidly—from PHP and Big Data/IoT to AI and Quantum Computing. With 39% of core skills projected to change by 2030, employers prioritize fast learners who can read documentation, test, and fix independently[cite: 1, 3].
-* **Human–AI Collaboration**: AI handles speed (drafting routine code, simple bug fixes, rapid prototyping), while humans own judgment (testing edge cases, security reviews, user needs, and explaining trade-offs)[cite: 1, 3].
-* **Personal Branding Beyond CGPA**: Recruiters check your digital footprint before offering an interview. Beyond grades, employers look for **6 key qualities**: proof of skills (real projects), AI collaboration, judgment, communication, consistency, and initiative[cite: 1, 3].
+* **Tech Evolution & Continuous Learning**: Tools evolve rapidly—from PHP and Big Data/IoT to AI and Quantum Computing. With 39% of core skills projected to change by 2030, employers prioritize fast learners who can read documentation, test, and fix independently.
+* **Human–AI Collaboration**: AI handles speed (drafting routine code, simple bug fixes, rapid prototyping), while humans own judgment (testing edge cases, security reviews, user needs, and explaining trade-offs).
+* **Personal Branding Beyond CGPA**: Recruiters check your digital footprint before offering an interview. Beyond grades, employers look for **6 key qualities**: proof of skills (real projects), AI collaboration, judgment, communication, consistency, and initiative.
 * **4-Year Career Roadmap (Road to 2030)**:
-  * **Year 1**: Set up GitHub & LinkedIn, build 1 small project[cite: 2, 3].
-  * **Year 2**: Build 2 projects with clear documentation and explore AI tools[cite: 2, 3].
-  * **Year 3**: Gain internship experience and contribute to open-source projects[cite: 2, 3].
-  * **Year 4**: Polish a 1-page CV and launch an MVP[cite: 1, 2, 3].
-* **Employee vs. Founder Mindset**: Working as an employee first offers a steady paycheck, lower risk, and mentorship to see how the industry operates before venturing out as a founder[cite: 2, 3].
+  * **Year 1**: Set up GitHub & LinkedIn, build 1 small project.
+  * **Year 2**: Build 2 projects with clear documentation and explore AI tools.
+  * **Year 3**: Gain internship experience and contribute to open-source projects.
+  * **Year 4**: Polish a 1-page CV and launch an MVP.
+* **Employee vs. Founder Mindset**: Working as an employee first offers a steady paycheck, lower risk, and mentorship to see how the industry operates before venturing out as a founder.
 
 ---
 
@@ -34,7 +40,7 @@ An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.
 
 > *"Innovation helps people most when speed is paired with human care and understanding every line."*
 
-Previously, I viewed personal branding as superficial self-promotion and relied on quick AI-generated answers without deeply checking edge cases[cite: 1]. This session shifted my mindset from being a passive student chasing grades to an active builder earning trust—learning one new tool each semester, reviewing AI outputs critically, and owning every line of code I ship[cite: 1, 3].
+Previously, I viewed personal branding as superficial self-promotion and relied on quick AI-generated answers without deeply checking edge cases. This session shifted my mindset from being a passive student chasing grades to an active builder earning trust—learning one new tool each semester, reviewing AI outputs critically, and owning every line of code I ship.
 
 ---
 
@@ -43,4 +49,4 @@ Previously, I viewed personal branding as superficial self-promotion and relied 
 - **LIM GUAN CHENG** (Matric: A26CS0162)
 - **TEE JIA XUAN** (Matric: A26CS0392)
 - **MUHAMMAD ADLI ZULFA BIN MOHAMAD ZAHID** (Matric: A26CS0191)
-- **MUHAMMAD AQIL ALHAY BIN ZULKARNAIN** (Matric: A26CS0206)[cite: 1, 2, 8]
+- **MUHAMMAD AQIL ALHAY BIN ZULKARNAIN** (Matric: A26CS0206).
