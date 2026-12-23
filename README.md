@@ -11,14 +11,10 @@ An e-Portfolio case study and two-page newsletter documenting **Industry Talk 4.
 
 ---
 
-## 📰 Two-Page Newsletter Showcase
-
 <p align="center">
-  <img src="./assets/newsletter-page-1.jpg" width="48%" alt="Newsletter Page 1" />
-  <img src="./assets/newsletter-page-2.jpg" width="48%" alt="Newsletter Page 2" />
+  <img src="./exact-filename-1.jpg" width="48%" alt="Newsletter Page 1" />
+  <img src="./exact-filename-2.jpg" width="48%" alt="Newsletter Page 2" />
 </p>
-
----
 
 ## 🧠 Key Highlights & Takeaways
 
